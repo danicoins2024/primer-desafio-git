@@ -29,30 +29,88 @@
 
         <section class="galeria">
             <div class="card">
-                <img src="/img/.git init.jpg" alt="Iniciando repositorio Git">
+                <img src="img/.git init.jpg" alt="Paso 1: git init">
                 <div class="card-content">
-                    <p>Iniciamos el repositorio con git init</p>
+                    <h4>Paso 1: Inicializar el repositorio</h4>
+                    <p>Ejecutamos el comando <strong>git init</strong> para crear un nuevo repositorio Git en nuestra carpeta de proyecto. Este comando inicializa un repositorio vacío y crea la carpeta oculta .git que contendrá toda la información de control de versiones.</p>
                 </div>
             </div>
 
             <div class="card">
-                <img src="/img/.git init - reaccion.jpg" alt="Git crea carpetas">
+                <img src="img/.git init - reaccion.jpg" alt="Paso 2: Respuesta de git init">
                 <div class="card-content">
-                    <p>Git reacciona creando carpetas en el repositorio</p>
+                    <h4>Paso 2: Confirmación del sistema</h4>
+                    <p>Git confirma que el repositorio ha sido inicializado correctamente. El sistema crea automáticamente la estructura de carpetas necesaria dentro de .git para gestionar todos los archivos y cambios del proyecto de forma organizada.</p>
                 </div>
             </div>
 
             <div class="card">
-                <img src="/img/.git init - REACCION ARCRHIVOS.jpg" alt="Árbol de archivos">
+                <img src="img/.git init - REACCION ARCRHIVOS.jpg" alt="Paso 3: Estructura de archivos">
                 <div class="card-content">
-                    <p>Git reacciona creando el árbol de archivos</p>
+                    <h4>Paso 3: Árbol de archivos Git</h4>
+                    <p>Podemos observar el árbol de archivos que Git ha creado. Esta estructura incluye subdirectorios como hooks, objects, refs e info, que son fundamentales para el funcionamiento interno de Git y el seguimiento de las versiones de nuestro código.</p>
                 </div>
             </div>
-            
+
             <div class="card">
-                <img src="/img/.git init - REACCION ARCRHIVOS- copia.jpg" alt="Árbol de archivos">
+                <img src="img/.git init - reaccion final con -m.jpg" alt="Paso 4: Git commit con mensaje">
                 <div class="card-content">
-                    <p>Git reacciona creando el árbol de archivos</p>
+                    <h4>Paso 4: Primer commit con mensaje</h4>
+                    <p>Ejecutamos <strong>git add .</strong> para agregar todos los archivos al área de staging, seguido de <strong>git commit -m "Primer commit"</strong> para guardar los cambios con un mensaje descriptivo. Este es nuestro primer punto de control en el historial del proyecto.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/.git init - REACCION ARCRHIVOS - copia.jpg" alt="Paso 5: Verificación final">
+                <div class="card-content">
+                    <h4>Paso 5: Verificación del repositorio</h4>
+                    <p>Verificamos nuevamente la estructura completa del repositorio después de realizar el commit. Todos los archivos están ahora siendo rastreados por Git y tenemos un historial de cambios que podemos consultar en cualquier momento usando comandos como git log.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="comandos-section" style="margin-top: 3rem;">
+            <h3>Comandos adicionales:</h3>
+            <ul class="comandos-list">
+                <li>git commit -m "mensaje descriptivo"</li>
+                <li>git log</li>
+            </ul>
+        </section>
+
+        <section class="galeria">
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 6: Git Commit con mensaje informativo</h4>
+                    <div class="terminal-box">
+                        <code>$ git commit -m "git commit sirve para devolver un mensaje por ejemplo informar el cambio de la fecha"</code>
+                    </div>
+                    <p>El comando <strong>git commit</strong> guarda los cambios en el historial del repositorio. La bandera <strong>-m</strong> nos permite agregar un mensaje descriptivo directamente desde la línea de comandos, explicando qué cambios se realizaron y por qué. Los mensajes claros son esenciales para mantener un historial comprensible del proyecto.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 7: Resultado del Commit</h4>
+                    <div class="terminal-box">
+                        <code>[master (root-commit) a743edf] git commit sirve para devolver un mensaje por ejemplo informar el cambio de la fecha<br>
+                        7 files changed, 263 insertions(+)<br>
+                        create mode 100644 contacto.html<br>
+                        create mode 100644 css/style.css</code>
+                    </div>
+                    <p>Git confirma que el commit se realizó exitosamente en la rama <strong>master</strong>. Nos muestra un resumen con el identificador único del commit (a743edf), la cantidad de archivos modificados (7 files) y las líneas agregadas (263 insertions). También lista los archivos nuevos que fueron creados en este commit.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 8: Ver el historial con Git Log</h4>
+                    <div class="terminal-box">
+                        <code>$ git log<br><br>
+                        commit a743edf54aa984e238c3572b287d2dfa0bcf1ffd (HEAD -> master)<br>
+                        Author: danicoins &lt;danicoins2024@gmail.com&gt;<br>
+                        Date: Wed Feb 4 18:57:38 2026 -0300</code>
+                    </div>
+                    <p>El comando <strong>git log</strong> muestra el historial completo de commits del repositorio. Podemos ver información detallada como el hash completo del commit, el autor, la fecha y hora exacta, y el mensaje descriptivo. Esta herramienta es fundamental para revisar la evolución del proyecto y entender los cambios realizados a lo largo del tiempo.</p>
                 </div>
             </div>
         </section>

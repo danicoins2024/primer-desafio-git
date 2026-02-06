@@ -113,10 +113,36 @@ h3 {
     padding: 1.5rem;
 }
 
+.card-content h4 {
+    color: #097918;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+
 .card-content p {
     color: #333;
-    font-size: 1.1rem;
-    text-align: center;
+    font-size: 1rem;
+    text-align: left;
+    line-height: 1.7;
+}
+
+.terminal-box {
+    background: #1e1e1e;
+    border-radius: 8px;
+    padding: 1.2rem;
+    margin: 1rem 0;
+    border-left: 4px solid #50e676;
+    overflow-x: auto;
+}
+
+.terminal-box code {
+    color: #d4d4d4;
+    font-family: 'Courier New', Consolas, monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    display: block;
+    white-space: pre-wrap;
 }
 
 /* Footer */
